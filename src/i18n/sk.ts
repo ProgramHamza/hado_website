@@ -285,17 +285,6 @@ export const sk: Copy = {
           "Vedie IT na AproMUN; doučuje matematiku a fyziku",
         ],
       },
-      {
-        role: "CEO",
-        photoAlt: "Daniel Štorcel",
-        bio: "Študentský podnikateľ a vývojár.",
-        highlights: [
-          "Medzinárodná cena za inovácie, JA Europe Foodathon (CarbonTrail)",
-          "Algoritmus na optimalizáciu nákupu elektriny, testovaný na reálnych dátach šiestich firiem",
-          "Výskumník v Slovenskej akadémii vied (materiály pre Li-ion batérie)",
-          "Cleaning toilets and shit",
-        ],
-      },
     ],
   },
   faq: {
@@ -358,6 +347,21 @@ export const sk: Copy = {
         a: "波動 (hadō) znamená po japonsky vlnu alebo vlnenie: odkaz na rádiové vlny, ktoré nesú každé stlačenie. Je krátky a ľahko sa vysloví v akomkoľvek jazyku.",
       },
     ],
+  },
+  ceo: {
+    name: "Daniel Štorcel",
+    role: "CEO",
+    photoAlt: "Daniel Štorcel",
+    bio: "Študentský podnikateľ a vývojár so skúsenosťami z IT konzultingu, automatizácie procesov a aplikovaného výskumu.",
+    highlights: [
+      "IT konzultant (na čiastočný úväzok) v SFÉRA, projekty klientskych technológií",
+      "Vytvoril a vlastní interný nástroj na automatizované generovanie hlasových nahrávok v Geniuso, ktorý sa stále používa",
+      "Výskumník v Slovenskej akadémii vied: povlaky oxidu zinočnatého pre elektródy Li-ion batérií",
+      "Algoritmus na optimalizáciu nákupu elektriny, testovaný na reálnych dátach šiestich firiem",
+      "Medzinárodná cena za inovácie, JA Europe Foodathon (CarbonTrail)",
+      "1. miesto na Slovensku, Európska štatistická súťaž",
+    ],
+    back: "Späť na hlavnú stránku",
   },
   footer: {
     text: "rádiofrekvenčné používateľské rozhranie. Na základe SkinTrack, CMU, 2016.",

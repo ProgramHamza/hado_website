@@ -275,17 +275,6 @@ export const en = {
           "IT lead at AproMUN; maths and physics tutor",
         ],
       },
-      {
-        role: "CEO",
-        photoAlt: "Daniel Štorcel",
-        bio: "Student entrepreneur and developer.",
-        highlights: [
-          "International Innovation Award, JA Europe Foodathon (CarbonTrail)",
-          "Energy-procurement optimisation algorithm, tested on real data from six companies",
-          "Researcher at the Slovak Academy of Sciences (Li-ion battery materials)",
-          "Cleaning toilets and shit",
-        ],
-      },
     ],
   },
   faq: {
@@ -348,6 +337,21 @@ export const en = {
         a: "波動 (hadō) is Japanese for wave, or wave motion: a nod to the radio waves that carry every press. It is short and easy to say in any language.",
       },
     ],
+  },
+  ceo: {
+    name: "Daniel Štorcel",
+    role: "CEO",
+    photoAlt: "Daniel Štorcel",
+    bio: "Student entrepreneur and developer with experience in IT consulting, process automation and applied research.",
+    highlights: [
+      "IT consultant (part-time) at SFÉRA, working on client technology projects",
+      "Built and owned an internal voice-generation automation tool at Geniuso, still in daily use",
+      "Researcher at the Slovak Academy of Sciences: zinc-oxide coatings for Li-ion battery electrodes",
+      "Energy-procurement optimisation algorithm, tested on real data from six companies",
+      "International Innovation Award, JA Europe Foodathon (CarbonTrail)",
+      "1st place in Slovakia, European Statistics Competition",
+    ],
+    back: "Back to the main site",
   },
   footer: {
     text: "radio frequency user interface. Based on SkinTrack, CMU, 2016.",
