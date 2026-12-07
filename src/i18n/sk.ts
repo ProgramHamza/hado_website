@@ -285,6 +285,17 @@ export const sk: Copy = {
           "Vedie IT na AproMUN; doučuje matematiku a fyziku",
         ],
       },
+      {
+        role: "CEO",
+        photoAlt: "Daniel Štorcel",
+        bio: "Študentský podnikateľ a vývojár.",
+        highlights: [
+          "Medzinárodná cena za inovácie, JA Europe Foodathon (CarbonTrail)",
+          "Algoritmus na optimalizáciu nákupu elektriny, testovaný na reálnych dátach šiestich firiem",
+          "Výskumník v Slovenskej akadémii vied (materiály pre Li-ion batérie)",
+          "Cleaning toilets and shit",
+        ],
+      },
     ],
   },
   faq: {

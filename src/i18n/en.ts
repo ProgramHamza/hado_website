@@ -275,6 +275,17 @@ export const en = {
           "IT lead at AproMUN; maths and physics tutor",
         ],
       },
+      {
+        role: "CEO",
+        photoAlt: "Daniel Štorcel",
+        bio: "Student entrepreneur and developer.",
+        highlights: [
+          "International Innovation Award, JA Europe Foodathon (CarbonTrail)",
+          "Energy-procurement optimisation algorithm, tested on real data from six companies",
+          "Researcher at the Slovak Academy of Sciences (Li-ion battery materials)",
+          "Cleaning toilets and shit",
+        ],
+      },
     ],
   },
   faq: {
